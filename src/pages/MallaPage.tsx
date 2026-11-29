@@ -278,7 +278,7 @@ export default function MallaPage({ careerId }: { careerId: CareerId }) {
                   </div>
                   <button
                     onClick={() => setMany(ids, !allDone)}
-                    className="text-[9px] font-bold uppercase tracking-wide px-1.5 py-0.5 rounded"
+                    className="min-h-11 rounded px-2 text-[10px] font-bold uppercase tracking-wide lg:min-h-0 lg:px-1.5 lg:py-0.5 lg:text-[9px]"
                     style={{ color: allDone ? GREEN : "rgba(26,76,94,0.55)", background: allDone ? "#e6f7ec" : "transparent", border: `1px solid ${allDone ? GREEN + "50" : "transparent"}` }}
                     title={allDone ? "Desmarcar semestre" : "Marcar semestre completo"}
                   >
